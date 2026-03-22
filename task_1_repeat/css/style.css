@@ -1,0 +1,300 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
+/* Importing Lato font */
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&display=swap");
+/* Importing Montserrat font */
+
+:root {
+  /* Global color variables */
+  --main--bg-color: #0b1b3a;
+  --orange-bg-color: orangered;
+}
+
+* {
+  /* Default font */
+  font-family: "airel", sans-serif;
+}
+
+/* Background styling utility classes */
+.main-bg {
+  background-color: var(--main--bg-color);
+}
+
+.main-bg-btn {
+  background-color: var(--main--bg-color);
+}
+
+.main-bg-btn:focus {
+  outline: 2px solid rgb(51, 255, 0);
+}
+
+.main-bg-btn:hover{
+  background-color: #14316a !important;
+  transform: scale(1.03);
+}
+
+.main-bg-btn:active {
+  background-color: #14316a !important;
+  transform: scale(0.95);
+}
+
+.orange-bg-btn:focus {
+  outline: 2px solid rgb(51, 255, 0);
+  border: none;
+}
+
+.orange-bg-btn:hover {
+  background-color: #da4610;
+  transform: scale(1.03);
+}
+
+.orange-bg-btn:active {
+  background-color: #da4610 !important;
+  transform: scale(0.95);
+  border: none;
+}
+
+.orange-bg {
+  background-color: var(--orange-bg-color);
+}
+
+.orange-bg-btn {
+  background-color: var(--orange-bg-color);
+}
+
+/* Navigation menu links */
+.nav-link {
+  color: var(--main--bg-color);
+}
+
+/* Buttons inside second navigation */
+#second_nav .btn {
+  cursor: pointer;
+  border: none;
+}
+
+.btn {
+  padding: 0px 30px;
+}
+
+/* Hero heading */
+.heading_1 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: clamp(2rem, 10vw, 3.5rem);
+  line-height: 1.1;
+}
+
+/* Color utility classes */
+.text-main-bg {
+  color: var(--main--bg-color);
+}
+
+.text-orange-bg {
+  color: var(--orange-bg-color);
+}
+
+.text-second-color {
+  color: #10407e;
+}
+
+/* Hero content margin control */
+.content_1 {
+  margin-left: 150px;
+  margin-right: 0px;
+}
+
+.toolset {
+  font-size: clamp(1.25rem, 5.4vw, 2.18rem);
+  line-height: 1.1;
+}
+
+/* Feature icons (below hero section) */
+.feature-icon {
+  width: 60px;
+  height: auto;
+}
+
+/* Padding for blue CTA section */
+.custom-padding {
+  padding: 50px 70px;
+}
+
+/* Decorative double quote icon */
+#double img {
+  height: 105px;
+  width: 105px;
+  opacity: 0.15;
+  top: 60px;
+  left: 50px;
+}
+
+/* Small headings */
+.p1 {
+  font-size: 20px;
+  letter-spacing: 0.1em;
+  z-index: 1;
+}
+
+/* Large quote text */
+.p2 {
+  font-size: clamp(1.1rem, 3.8vw, 2.75rem);
+  line-height: 1.25;
+}
+
+#blind {
+  padding: 50px;
+}
+
+/* Challenges section spacing */
+#challenges {
+  padding-top: 50px;
+}
+
+/* Small icon list images */
+.icon {
+  height: 35px;
+  top: -10px;
+  left: -50px;
+}
+
+/* Logo strip images */
+.logo {
+  max-height: auto;
+  width: 100px;
+}
+
+/* Padding for visibility section */
+.toolset-padding {
+  padding-left: 90px;
+}
+
+/* Large typography block */
+.visibility {
+  font-size: clamp(1.5rem, 3.2vw, 2.5rem);
+  letter-spacing: 1px;
+  line-height: 1.1;
+}
+
+/* Quote icon in video section */
+#quote img {
+  width: 200px;
+  height: 250px;
+  opacity: 0.2;
+  top: 40px;
+}
+
+/* Video section spacing */
+.video_div {
+  padding: 50px 20px;
+  padding-bottom: 17rem;
+}
+
+/* Smaller text */
+.small_text {
+  font-size: 12px;
+  letter-spacing: 0.05em;
+  line-height: 1.5;
+}
+
+/* Video wrapper position */
+.video-wrapper {
+  bottom: -38%;
+  z-index: 2;
+}
+
+/* Max width of embedded video */
+.video-ratio {
+  width: 100%;
+  width: 840px;
+}
+
+/* Margin before demo CTA */
+.custom-margin {
+  margin-top: 340px;
+}
+
+/* Orange border helper */
+.border-orange-bg {
+  border-color: orangered !important;
+}
+
+/* Features section headings */
+.three {
+  font-size: 1.15rem;
+}
+
+.custom-bg {
+  background-color: #e6edee;
+}
+
+/* Step icons */
+.img_1 {
+  height: 50px;
+  aspect-ratio: 1/1;
+}
+
+.img_2 {
+  height: 100px;
+  aspect-ratio: 1/1;
+}
+
+/* Step section bottom positioning */
+.custom-position_1 {
+  bottom: -300px;
+}
+
+/* Extra spacing in upgrade section */
+.image-div {
+  padding-bottom: 23rem;
+}
+
+/* Margin for depth section */
+.depth-margin {
+  margin-top: 320px;
+  margin-bottom: 10px;
+}
+
+/* Blog image boxes */
+.img_3 {
+  height: 350px;
+  width: 650px;
+  overflow: hidden;
+}
+
+.img_3 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+img:hover {
+  transform: scale(1.03);
+  transition: transform 0.3s ease;
+}
+
+/* Footer hero background */
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: #0b1b3a;
+}
+
+/* Black layer diagonal effect */
+.layer-black {
+  position: absolute;
+  width: 120%;
+  height: 190px;
+  background: black;
+  top: -70px;
+  left: 0%;
+  transform: skewY(7deg);
+}
+
+.last-padding {
+  padding-top: 250px;
+}
+
+.custom-position {
+  bottom: -310px;
+  margin: 10px;
+}

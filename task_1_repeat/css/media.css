@@ -1,0 +1,185 @@
+/* MEDIA QUERIES FOR LARGE DEVICES */
+@media (min-width: 992px) {
+  /* Adjust nav padding */
+  .custom-nav-padding {
+    padding-left: 150px;
+  }
+
+  #content_2 {
+    padding-left: 0px;
+  }
+
+  /* Adjust spacing */
+  #blind {
+    padding: 50px 100px;
+  }
+}
+
+/* Extra large desktop */
+@media (min-width: 1400px) {
+  .custom-nav-padding {
+    padding-left: 200px;
+  }
+}
+
+/* Medium devices (tablet) */
+@media (min-width: 768px) {
+  .custom-gutter {
+    --bs-gutter-x: 5rem;
+  }
+}
+
+/* Slightly smaller monitors */
+@media (max-width: 1500px) {
+  .content_1 {
+    margin-left: 100px;
+  }
+}
+
+@media (max-width: 1444px) {
+  .content_1 {
+    margin-left: 50px;
+  }
+}
+
+@media (max-width: 1034px) {
+  .content_1 {
+    margin-left: 5px;
+  }
+}
+
+/* Screens below 992px wide */
+@media (max-width: 992px) {
+  #double img {
+    top: 60px;
+    left: 10px;
+  }
+
+  #challenges {
+    padding-top: 20px;
+  }
+
+  .video-ratio {
+    max-width: 720px;
+  }
+
+  .video-wrapper {
+    bottom: -25%;
+  }
+
+  .custom-margin {
+    margin-top: 240px;
+  }
+
+  .custom-position {
+    bottom: -450px;
+  }
+
+  .image-div {
+    padding-bottom: 35rem;
+  }
+
+  .depth-margin {
+    margin-top: 450px;
+  }
+
+  .custom-padding {
+    padding: 40px 60px;
+  }
+}
+
+/* Screens below 768px wide */
+@media (max-width: 767px) {
+  .feature-icon {
+    width: 50px;
+  }
+
+  .video-ratio {
+    max-width: 520px;
+  }
+
+  .video-wrapper {
+    bottom: -20%;
+  }
+
+  .video_div {
+    padding-bottom: 13rem;
+  }
+
+  .custom-margin {
+    margin-top: 200px;
+  }
+
+  .custom-position {
+    bottom: -350px;
+  }
+
+  .visible {
+    display: none;
+  }
+
+  .depth-margin {
+    margin-top: 350px;
+  }
+
+}
+
+/* Mobile screens under 576px */
+@media (max-width: 576px) {
+  .p0 {
+    padding: 25px;
+  }
+
+  .video-ratio {
+    max-width: 350px;
+  }
+
+  .video_div {
+    padding-bottom: 8rem;
+  }
+
+  .video-wrapper {
+    bottom: -15%;
+  }
+
+  .custom-margin {
+    margin-top: 140px;
+  }
+
+  .custom-padding {
+    padding: 20px 40px;
+  }
+
+  .toolset-padding {
+    padding-left: 12px;
+  }
+
+  .custom-position {
+    bottom: -320px;
+  }
+
+  .depth-margin {
+    margin-top: 320px;
+  }
+}
+
+/* Very small screens under 535px */
+@media (max-width: 548px) {
+  .custom-position {
+    bottom: -390px;
+    margin: 10px;
+  }
+
+  .depth-margin {
+    margin-top: 390px;
+  }
+}
+@media (max-width: 475px) {
+  .custom-position {
+    bottom: -415px;
+  }
+
+  .depth-margin {
+    margin-top: 420px;
+  }
+}
