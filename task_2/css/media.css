@@ -1,0 +1,66 @@
+@media (max-width: 1200px) {
+  .custom-table_2 {
+    width: 100%;
+    overflow-x: scroll;
+    overflow-y: hidden;
+  }
+
+  .custom-table_2 table {
+    min-width: 600px;
+  }
+  .custom-table_2::-webkit-scrollbar {
+    height: 5px;
+  }
+
+  .custom-table_2::-webkit-scrollbar-thumb {
+    background: #aeaeae;
+    border-radius: 4px;
+  }
+}
+
+@media (max-width: 992px) {
+  html {
+    font-size: 14px;
+  }
+  .custom-layout {
+    flex-direction: column;
+  }
+  .custom-layout .left-box {
+    width: 100%;
+  }
+
+  .custom-layout .right-box {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  html {
+    font-size: 13px;
+  }
+
+  .table_icon {
+    width: 25px;
+  }
+  .hamburger {
+    width: 15px;
+    opacity: 0.5;
+  }
+  .play-button img {
+    width: 18px;
+    aspect-ratio: 9/1;
+  }
+}
+
+@media (max-width: 576px) {
+  html {
+    font-size: 12px;
+  }
+  .we_3 {
+    width: 150px;
+  }
+  .play-button img {
+    width: 18px;
+    aspect-ratio: 9/1;
+  }
+}

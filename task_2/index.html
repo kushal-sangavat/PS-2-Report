@@ -1,0 +1,1470 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- MAIN HEAD SECTION START -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task_2</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/media.css" />
+  <link rel="icon" href="assets/apple-touch-icon.png" type="image/png" />
+</head>
+
+<body>
+  <!-- BOOTSTRAP SCRIPTS -->
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+    integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+    integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+    crossorigin="anonymous"></script>
+
+  <header>
+    <div>
+      <nav class="navbar bg-dark fixed">
+        <div class="container-fluid">
+          <button class="navbar-toggler bg-light px-1" type="button" data-bs-toggle="offcanvas"
+            data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <span class="text-white d-flex align-items-center">
+            <span class="home my-2 mx-3">
+              <img class="" src="assets/group.png" alt="">
+            </span>
+            <span class="home my-2 mx-3">
+              <img class="" src="assets/speech-bubble.png" alt="">
+            </span>
+            <span class="profile_2 my-2 ms-3">
+              <img src="assets/profile.avif" alt="Profile">
+            </span>
+            <span class="my-2 mx-3">
+              <li class="nav-item dropdown rounded-2">
+                <a class="nav-link dropdown-toggle hover:rounded-2 ps-2" href="#" role="button"
+                  data-bs-toggle="dropdown">
+                  Victoria
+                </a>
+                <ul class="dropdown-menu dropdown-menu-end bg-dark">
+                  <li><a class="dropdown-item" href="#">Profile</a></li>
+                  <li><a class="dropdown-item" href="#">Support</a></li>
+                  <hr class="dropdown-divider">
+                  <li class="px-1"><a class="dropdown-item bg-danger rounded-5" href="#">Logout</a></li>
+                </ul>
+              </li>
+            </span>
+          </span>
+
+          <!-- <a class="navbar-brand text-white" href="#">Offcanvas navbar</a> -->
+          <div class="offcanvas offcanvas-start text-white bg-dark" tabindex="-1" id="offcanvasNavbar"
+            aria-labelledby="offcanvasNavbarLabel">
+            <div class="offcanvas-header pb-5">
+              <div class="profile">
+                <img src="assets/profile.avif" alt="Profile">
+              </div>
+              <div class="d-flex flex-column ps-2">
+                <p class="mb-0">Victoria Baker</p>
+                <p class="text-secondary mb-0">Senior Developer</p>
+              </div>
+              <button class="btn-close bg-white" data-bs-dismiss="offcanvas"></button>
+            </div>
+
+            <div class="offcanvas-body">
+              <p class="text-secondary ps-2">MAIN</p>
+
+              <ul class="navbar-nav justify-content-start">
+                <li class="nav-item px-2 py-1">
+                  <span class="home">
+                    <img src="assets/home.png" alt="">
+                  </span>
+                  <a class="nav-link ps-2" href="#">Dashboard</a>
+                </li>
+
+                <li class="nav-item dropdown rounded-2">
+                  <span class="home ps-2">
+                    <img src="assets/dashboard.png" alt="">
+                  </span>
+                  <a class="nav-link dropdown-toggle ps-2" href="#" role="button" data-bs-toggle="dropdown">
+                    Layout
+                  </a>
+                  <ul class="dropdown-menu bg-dark ps-4">
+                    <li><a class="dropdown-item" href="#">Default Layout</a></li>
+                    <li><a class="dropdown-item" href="#">Layout 2</a></li>
+                    <li><a class="dropdown-item" href="#">Layout 3</a></li>
+                    <li><a class="dropdown-item" href="#">Layout 4</a></li>
+                    <li><a class="dropdown-item" href="#">Layout 5</a></li>
+                    <li><a class="dropdown-item" href="#">Layout 6</a></li>
+                    <li><a class="dropdown-item" href="#">Layout 7</a></li>
+                  </ul>
+                </li>
+                <li class="nav-item px-2 py-1">
+                  <span class="home">
+                    <img src="assets/justify.png" alt="">
+                  </span>
+                  <a class="nav-link ps-2" href="#">Themes</a>
+                </li>
+                <li class="nav-item px-2 py-1">
+                  <span class="home">
+                    <img src="assets/justify.png" alt="">
+                  </span>
+                  <a class="nav-link ps-2" href="#">Starter Kit</a>
+                </li>
+                <li class="nav-item px-2 py-1 d-flex align-items-center">
+                  <span class="home">
+                    <img src="assets/list.png" alt="">
+                  </span>
+                  <a class="nav-link ps-2" href="#">Changelog</a>
+                  <span class="version bg-primary rounded-2 px-2">3.0</span>
+                </li>
+                <li class="nav-item px-2 py-1">
+                  <span class="home">
+                    <img src="assets/calendar_1.png" alt="">
+                  </span>
+                  <a class="nav-link ps-2" href="#">RTL Version</a>
+                </li>
+                <p class="text-secondary px-2 py-1 my-2">Forms</p>
+                <li class="nav-item dropdown rounded-2">
+                  <span class="home ps-2">
+                    <img src="assets/dashboard.png" alt="">
+                  </span>
+                  <a class="nav-link dropdown-toggle ps-2" href="#" role="button" data-bs-toggle="dropdown">
+                    Form components
+                  </a>
+                  <ul class="dropdown-menu bg-dark ps-4">
+                    <li><a class="dropdown-item" href="#">Basic Components</a></li>
+                    <li><a class="dropdown-item" href="#">Checkboxes & radios</a></li>
+                    <li><a class="dropdown-item" href="#">Select2selects</a></li>
+                    <li><a class="dropdown-item" href="#">Bootstrp multiselect</a></li>
+                    <li><a class="dropdown-item" href="#">Input groups</a></li>
+                    <li><a class="dropdown-item" href="#">Extended controls</a></li>
+                    <li><a class="dropdown-item" href="#">Floating controls</a></li>
+                  </ul>
+                </li>
+                <li class="nav-item px-2 py-1">
+                  <span class="home">
+                    <img src="assets/justify.png" alt="">
+                  </span>
+                  <a class="nav-link ps-2" href="#">JSON forms</a>
+                </li>
+                <li class="nav-item px-2 py-1">
+                  <span class="home">
+                    <img src="assets/justify.png" alt="">
+                  </span>
+                  <a class="nav-link ps-2" href="#">Text editors</a>
+                </li>
+                <li class="nav-item px-2 py-1">
+                  <span class="home">
+                    <img src="assets/justify.png" alt="">
+                  </span>
+                  <a class="nav-link ps-2" href="#">Pickers</a>
+                </li>
+                <li class="nav-item px-2 py-1">
+                  <span class="home">
+                    <img src="assets/justify.png" alt="">
+                  </span>
+                  <a class="nav-link ps-2" href="#">Form layouts</a>
+                </li>
+                <p class="text-secondary px-2 py-1 my-2">Components</p>
+                <li class="nav-item dropdown rounded-2">
+                  <span class="home ps-2">
+                    <img src="assets/dashboard.png" alt="">
+                  </span>
+                  <a class="nav-link dropdown-toggle ps-2" href="#" role="button" data-bs-toggle="dropdown">
+                    Basic components
+                  </a>
+                  <ul class="dropdown-menu bg-dark ps-4">
+                    <li><a class="dropdown-item" href="#">Basic Components</a></li>
+                    <li><a class="dropdown-item" href="#">Checkboxes & radios</a></li>
+                    <li><a class="dropdown-item" href="#">Select2selects</a></li>
+                    <li><a class="dropdown-item" href="#">Bootstrp multiselect</a></li>
+                    <li><a class="dropdown-item" href="#">Input groups</a></li>
+                    <li><a class="dropdown-item" href="#">Extended controls</a></li>
+                    <li><a class="dropdown-item" href="#">Floating controls</a></li>
+                  </ul>
+                </li>
+                <li class="nav-item px-2 py-1">
+                  <span class="home">
+                    <img src="assets/justify.png" alt="">
+                  </span>
+                  <a class="nav-link ps-2" href="#">Content Styling</a>
+                </li>
+                <li class="nav-item px-2 py-1">
+                  <span class="home">
+                    <img src="assets/justify.png" alt="">
+                  </span>
+                  <a class="nav-link ps-2" href="#">extra components</a>
+                </li>
+                <li class="nav-item px-2 py-1">
+                  <span class="home">
+                    <img src="assets/justify.png" alt="">
+                  </span>
+                  <a class="nav-link ps-2" href="#">color system</a>
+                </li>
+                <li class="nav-item px-2 py-1">
+                  <span class="home">
+                    <img src="assets/justify.png" alt="">
+                  </span>
+                  <a class="nav-link ps-2" href="#">animation</a>
+                </li>
+                <li class="nav-item px-2 py-1">
+                  <span class="home">
+                    <img src="assets/justify.png" alt="">
+                  </span>
+                  <a class="nav-link ps-2" href="#">Icon</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div>
+      <nav class="d-flex align-items-start nav_2">
+        <div class="p-3 d-flex align-items-center">
+          <span class="icons">
+            <img src="assets/back-button.png" alt="">
+          </span>
+          <span type="button" class="ps-2">
+            <p class="fw-bold fs-4 d-inline-block mb-0">Home</p>-Dashboard
+          </span>
+        </div>
+        <div class="nav_2_component d-flex my-2 me-sm-2">
+          <div class="d-flex flex-column align-items-center p-2 p-sm-3 effect">
+            <div class="icons">
+              <img src="assets/growth.png" alt="statics">
+            </div>
+            <p class="mb-0">Statistics</p>
+          </div>
+          <div class="d-flex flex-column align-items-center p-2 p-sm-3 effect">
+            <div class="icons">
+              <img src="assets/calculator.png" alt="statics">
+            </div>
+            <p class="mb-0">Invoices</p>
+          </div>
+          <div class="d-flex flex-column align-items-center p-2 p-sm-3 effect">
+            <div class="icons">
+              <img src="assets/calendar.png" alt="statics">
+            </div>
+            <p class="mb-0">Schedule</p>
+          </div>
+        </div>
+      </nav>
+      <hr class="my-0">
+      <nav class="d-flex align-items-center px-2">
+        <div class="d-flex align-items-center p-2 effect">
+          <div class="icons_2 p-1">
+            <img src="assets/home.png" alt="">
+          </div>
+          <p class="mb-0">Home <span class="text-secondary">/ Dashboard</span></p>
+        </div>
+        <div class="d-flex nav_2_component ">
+          <div class="p-2 effect">
+            <span class="icons_2">
+              <img src="assets/home.png" alt="">
+            </span>
+            <span class="mb-0">Support</span>
+          </div>
+          <li class="nav-item_2 rounded-2 p-2 effect">
+            <span class="icons_2 ps-2">
+              <img src="assets/gear.png" alt="">
+            </span>
+            <a class="nav-link_2 dropdown-toggle " href="#" data-bs-toggle="dropdown">
+              Settings
+            </a>
+            <ul class="dropdown-menu bg-dark ps-2">
+              <li><a class="dropdown-item" href="#">Basic Components</a></li>
+              <li><a class="dropdown-item" href="#">Checkboxes & radios</a></li>
+              <li><a class="dropdown-item" href="#">Select2selects</a></li>
+              <li><a class="dropdown-item" href="#">Bootstrp multiselect</a></li>
+              <li><a class="dropdown-item" href="#">Input groups</a></li>
+              <li><a class="dropdown-item" href="#">Extended controls</a></li>
+              <li><a class="dropdown-item" href="#">Floating controls</a></li>
+            </ul>
+          </li>
+        </div>
+      </nav>
+      <hr class="my-0">
+    </div>
+
+
+    <div class="container-fluid d-flex custom-layout p-4 gap-4">
+
+      <!-- Left-Main-Box -->
+      <div class="left-box d-flex flex-column gap-4">
+        <div class="card rounded-0 p-sm-4">
+
+          <div class="card-body d-flex">
+            <h5 class="card-title">Traffic Sources</h5>
+            <div class="form-check form-switch nav_2_component">
+              <input class="form-check-input switch-large" type="checkbox" value="" id="checkNativeSwitch" switch>
+              <label class="ps-1 form-check-label" for="checkNativeSwitch">
+                Live Updates
+              </label>
+            </div>
+          </div>
+          <div class="row g-4 d-flex justify-content-center">
+
+            <div class="col-lg-4 col-md-6 col-sm-4 d-flex justify-content-center">
+              <div class="box d-flex flex-column align-items-center">
+                <div class="d-flex align-items-center mb-2">
+                  <div class="icons_3 border border-2 border-success py-2 px-3 d-flex">
+                    <img src="assets/plus.png" alt="">
+                  </div>
+                  <div class="ps-2">
+                    <p class="mb-0 fw-bold">Victoria Baker</p>
+                    <p class="text-secondary mb-0">Senior Developer</p>
+                  </div>
+                </div>
+
+                <div class="we_3 ">
+                  <img src="assets/green_beat.jpg" alt="">
+                </div>
+              </div>
+            </div>
+
+
+            <div class="col-lg-4 col-md-6 col-sm-4 d-flex justify-content-center">
+              <div class="box d-flex flex-column align-items-center">
+                <div class="d-flex align-items-center mb-2">
+                  <div class="icons_3 border border-2 border-danger py-2 px-3 d-flex">
+                    <img src="assets/Watch--Streamline-Ionic-Filled.png" alt="">
+                  </div>
+                  <div class="ps-2">
+                    <p class="mb-0 fw-bold">Victoria Baker</p>
+                    <p class="text-secondary mb-0">Senior Developer</p>
+                  </div>
+                </div>
+
+                <div class="we_3">
+                  <img src="assets/wave_graph.jpeg" alt="">
+                </div>
+              </div>
+            </div>
+
+
+            <div class="col-lg-4 col-md-6 col-sm-4 d-flex justify-content-center">
+              <div class="box d-flex flex-column align-items-center">
+                <div class="d-flex align-items-center mb-2">
+                  <div class="icons_3 border border-2 border-primary py-2 px-3 d-flex">
+                    <img src="assets/people.png" alt="">
+                  </div>
+                  <div class="ps-2">
+                    <p class="mb-0 fw-bold">Victoria Baker</p>
+                    <p class="text-secondary mb-0">Senior Developer</p>
+                  </div>
+                </div>
+
+                <div class="we_3 my-sm-3">
+                  <img src="assets/r.jpg" alt="">
+                </div>
+              </div>
+            </div>
+
+          </div>
+          <img src="assets/image-asset.webp" class="card-img-top" alt="...">
+        </div>
+
+
+        <div class="card rounded-0 p-sm-4 p-3">
+
+          <div class="card-body d-flex">
+            <h5 class="card-title">Marketing campaigns</h5>
+            <div class="nav_2_component">
+              <span class="bg-success text-white rounded-4 py-1 px-2">28 active</span>
+              <span class="r fw-bold">く</span>
+            </div>
+          </div>
+          <div class="row py-4 g-4 d-flex ">
+
+            <div class="col-lg-4 col-md-6 col-sm-4 d-flex justify-content-center">
+              <div class="box">
+                <div class="d-flex align-items-center mb-2">
+                  <div class="segment_icon py-2 px-3 d-flex">
+                    <img src="assets/segmentation.png" alt="">
+                  </div>
+                  <div class="ps-2">
+                    <p class="mb-0 fw-bold fs-5">38,289</p>
+                    <p class="text-secondary mb-0 text-nowrap">May 12, 12:30 am</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="col-lg-4 col-md-6 col-sm-4 d-flex justify-content-center">
+              <div class="box">
+                <div class="d-flex align-items-center mb-2">
+                  <div class="segment_icon py-2 px-3 d-flex">
+                    <img src="assets/segmentation.png" alt="">
+                  </div>
+                  <div class="ps-2">
+                    <p class="mb-0 fw-bold fs-5">2,458</p>
+                    <p class="text-secondary mb-0">Jun 4, 4:00 am</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-4 d-flex justify-content-center align-items-center">
+              <div>
+                <div class="text-white bg-primary d-flex p-1 rounded-1">
+                  <span class="home d-flex align-items-center pe-1">
+                    <img src="assets/scroll.png" alt="">
+                  </span>
+                  <span>View Report</span>
+                </div>
+              </div>
+            </div>
+
+
+          </div>
+          <hr class="my-0">
+          <div class="table-scroll-x p-3">
+            <table class="table">
+              <thead>
+                <tr class="thick-bottom">
+                  <th scope="col">Campaign</th>
+                  <th scope="col">Client</th>
+                  <th scope="col">Changes</th>
+                  <th scope="col">Budget</th>
+                  <th scope="col">Status</th>
+                  <th scope="col"><span class="r fw-lighter">く</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="text-secondary">Today</td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                  <td>
+                    <div class="icons_3">
+                      <img src="assets/record-button.png" alt="">
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="d-flex align-items-center">
+                      <div>
+                        <img class="table_icon" src="assets/facebook.png" alt="">
+                      </div>
+                      <div class="ps-3">
+                        <p class="fw-medium mb-0">Facebook</p>
+                        <p class="text-secondary mb-0">2:00-3:00</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="text-secondary">Mintlime</td>
+                  <td>
+                    <span class="text-success">
+                      <img class="table_grow_icon" src="assets/right-angle.png" alt="">
+                      2.43%
+                    </span>
+                  </td>
+                  <td class="fw-bold">$5,489</td>
+                  <td class="fw-medium"><span class="bg-primary text-white py-1 px-2 rounded-2">Active</span>
+                  </td>
+                  <td><img class="hamburger" src="assets/more.png" alt=""></td>
+
+                </tr>
+                <tr>
+                  <td>
+                    <div class="d-flex align-items-center">
+                      <div>
+                        <img class="table_icon" src="assets/youtube.png" alt="">
+                      </div>
+                      <div class="ps-3">
+                        <p class="fw-medium mb-0">Youtube Videos</p>
+                        <p class="text-secondary mb-0">2:00-3:00</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="text-secondary">CDsoft</td>
+                  <td>
+                    <span class="text-success">
+                      <img class="table_grow_icon" src="assets/right-angle.png" alt="">
+                      2.43%
+                    </span>
+                  </td>
+                  <td class="fw-bold">$2,592</td>
+                  <td class="fw-medium"><span class="bg-danger text-white py-1 px-2 rounded-2">Closed</span>
+                  </td>
+                  <td><img class="hamburger" src="assets/more.png" alt=""></td>
+
+                </tr>
+                <tr>
+                  <td>
+                    <div class="d-flex align-items-center">
+                      <div>
+                        <img class="table_icon" src="assets/Spotify.png" alt="">
+                      </div>
+                      <div class="ps-3">
+                        <p class="fw-medium mb-0">Spotify Ads</p>
+                        <p class="text-secondary mb-0">2:00-3:00</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="text-secondary">Diligence</td>
+                  <td>
+                    <span class="text-danger">
+                      <img class="table_down_icon" src="assets/down-right.png" alt="">
+                      -8.02%
+                    </span>
+                  </td>
+                  <td class="fw-bold">$1,268</td>
+                  <td class="fw-medium"><span class="bg-secondary text-white py-1 px-2 rounded-2 text-nowrap">On
+                      hold</span>
+                  </td>
+                  <td><img class="hamburger" src="assets/more.png" alt=""></td>
+
+                </tr>
+                <tr class="thick-bottom">
+                  <td>
+                    <div class="d-flex align-items-center">
+                      <div>
+                        <img class="table_icon" src="assets/twitter.png" alt="">
+                      </div>
+                      <div class="ps-3">
+                        <p class="fw-medium mb-0">Twitter Ads</p>
+                        <p class="text-secondary mb-0">2:00-3:00</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="text-secondary">Deluxe</td>
+                  <td>
+                    <span class="text-success">
+                      <img class="table_grow_icon" src="assets/right-angle.png" alt="">
+                      2.78%
+                    </span>
+                  </td>
+                  <td class="fw-bold">$7,467</td>
+                  <td class="fw-medium"><span class="bg-secondary text-white py-1 px-2 rounded-2 text-nowrap">On
+                      hold</span>
+                  </td>
+                  <td><img class="hamburger" src="assets/more.png" alt=""></td>
+                </tr>
+                <tr>
+                  <td class="text-secondary">Yesterday</td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                  <td>
+                    <div class="icons_3">
+                      <img src="assets/record-button.png" alt="">
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="d-flex align-items-center">
+                      <div>
+                        <img class="table_icon" src="assets/bing.png" alt="">
+                      </div>
+                      <div class="ps-3">
+                        <p class="fw-medium mb-0">Bing campaign</p>
+                        <p class="text-secondary mb-0">10:00-11:00</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="text-secondary">Metrics</td>
+                  <td>
+                    <span class="text-danger">
+                      <img class="table_down_icon" src="assets/down-right.png" alt="">
+                      -5.78%
+                    </span>
+                  </td>
+                  <td class="fw-bold">$7,467</td>
+                  <td class="fw-medium"><span
+                      class="bg-success text-white py-1 px-2 rounded-2 text-nowrap">Pending</span>
+                  </td>
+                  <td><img class="hamburger" src="assets/more.png" alt=""></td>
+
+                </tr>
+                <tr>
+                  <td>
+                    <div class="d-flex align-items-center">
+                      <div>
+                        <img class="table_icon" src="assets/social.png" alt="">
+                      </div>
+                      <div class="ps-3">
+                        <p class="fw-medium mb-0">Amazon ads</p>
+                        <p class="text-secondary mb-0">2:00-3:00</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="text-secondary">Blueish</td>
+                  <td>
+                    <span class="text-success">
+                      <img class="table_grow_icon" src="assets/right-angle.png" alt="">
+                      2.78%
+                    </span>
+                  </td>
+                  <td class="fw-bold">$7,467</td>
+                  <td class="fw-medium"><span
+                      class="bg-primary text-white py-1 px-2 rounded-2 text-nowrap">Active</span>
+                  </td>
+                  <td><img class="hamburger" src="assets/more.png" alt=""></td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="d-flex align-items-center">
+                      <div>
+                        <img class="table_icon" src="assets/dribbble.png" alt="">
+                      </div>
+                      <div class="ps-3">
+                        <p class="fw-medium mb-0">Dribbble ads</p>
+                        <p class="text-secondary mb-0">2:00-3:00</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="text-secondary">Teamable</td>
+                  <td>
+                    <span class="text-danger">
+                      <img class="table_down_icon" src="assets/down-right.png" alt="">
+                      -9.83%
+                    </span>
+                  </td>
+                  <td class="fw-bold">$7,467</td>
+                  <td class="fw-medium"><span class="bg-danger text-white py-1 px-2 rounded-2 text-nowrap">Closed</span>
+                  </td>
+                  <td><img class="hamburger" src="assets/more.png" alt=""></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="container-fluid">
+          <div class="row d-flex gap-4 text-white">
+            <div class="col p-0">
+              <div class="card rounded-0 bg-success border-0 text-white col_3">
+                <div class="card-body">
+                  <div class="d-flex">
+                    <p class="card-title fw-bold fs-4">3450</p>
+                    <p class="bg-dark nav_2_component rounded-4 py-1 px-2">+53.6%</p>
+                  </div>
+                  <p class="card-text">Members online<br>489 avg</p>
+                </div>
+                <img src="assets/graph_gray.png" class="card-img rounded-0 mb-4" alt="...">
+              </div>
+            </div>
+            <div class="col p-0">
+              <div class="card rounded-0 border-0 bg-danger text-white col_3">
+                <div class="card-body">
+                  <div class="d-flex">
+                    <p class="card-title fw-bold fs-4">49.4%</p>
+                    <div class="d-flex nav_2_component">
+                      <div class="setting_icon pe-3">
+                        <img src="assets/setting.png" alt="">
+                      </div>
+                      <p class=" r fw-lighter">く</p>
+                    </div>
+                  </div>
+                  <p class="card-text">Current server load<br>34.6% avg</p>
+                </div>
+                <img src="assets/RC+1.jpg" class="card-img rounded-0 mb-4" alt="...">
+              </div>
+            </div>
+            <div class="col p-0">
+              <div class="card rounded-0 border-0 bg-primary text-white col_3">
+                <div class="card-body">
+                  <div class="d-flex">
+                    <p class="card-title fw-bold fs-4">49.4%</p>
+                    <div class="nav_2_component">
+                      <span class="refresh_icon">
+                        <img src="assets/refresh-arrow.png" alt="">
+                      </span>
+                    </div>
+                  </div>
+                  <p class="card-text">Current server load<br>34.6% avg</p>
+                </div>
+                <img src="assets/bar-graph_2.png" class="card-img rounded-0 mb-4" alt="...">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card rounded-0 p-sm-4 p-3">
+
+          <div class="card-body d-flex">
+            <h5 class="card-title">Support Tickets</h5>
+            <div class="nav_2_component">
+              <!-- <input type="date" value="2026-01-10" min="2026-01-01" max="2026-12-31"> -->
+              <input class="border-0" type="date" value="2026-01-15" min="2026-01-01" max="2026-12-31">
+            </div>
+          </div>
+          <div class="row py-4 g-4 d-flex ">
+
+            <div class="col-lg-3 col-md-6 col-sm-4 d-flex justify-content-center">
+              <div class="box">
+                <div class="d-flex align-items-center mb-2">
+                  <div class="segment_icon py-2 px-3 d-flex">
+                    <img src="assets/segmentation.png" alt="">
+                  </div>
+                  <div class="">
+                    <p class="mb-0 fw-bold fs-5">14,327</p>
+                    <p class="text-secondary mb-0 text-nowrap">Jun 16, 10:00 am</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="col-lg-3 col-md-6 col-sm-4 d-flex justify-content-center">
+              <div class="box">
+                <div class="d-flex align-items-center mb-2">
+                  <div class="segment_icon py-2 px-3 d-flex">
+                    <img src="assets/segmentation.png" alt="">
+                  </div>
+                  <div class="">
+                    <p class="mb-0 fw-bold fs-5">1,132</p>
+                    <p class="text-secondary mb-0">total tickets</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-4 d-flex justify-content-center">
+              <div class="box">
+                <div class="d-flex align-items-center mb-2">
+                  <div class="segment_icon py-2 px-3 d-flex">
+                    <img src="assets/segmentation.png" alt="">
+                  </div>
+                  <div class="">
+                    <p class="mb-0 fw-bold fs-5">06:25:00</p>
+                    <p class="text-secondary mb-0">response time</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-4 d-flex justify-content-center align-items-center">
+              <div>
+                <div class="text-white bg-primary d-flex p-1 rounded-1">
+                  <span class="home d-flex align-items-center pe-1">
+                    <img src="assets/scroll.png" alt="">
+                  </span>
+                  <span>View Report</span>
+                </div>
+              </div>
+            </div>
+
+
+          </div>
+          <hr class="my-0">
+          <div class="table-scroll-x p-3">
+            <table class="table custom-table">
+              <thead>
+                <tr class="thick-bottom">
+                  <th scope="col">Due</th>
+                  <th scope="col">User</th>
+                  <th scope="col">Description</th>
+                  <th scope="col"><span class="r fw-lighter">く</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="text-secondary">Active tickets</td>
+                  <td></td>
+                  <td></td>
+                  <td class="fw-medium"><span class="bg-success text-white py-1 px-2 rounded-4 text-nowrap">24</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <p class="fw-bold mb-0">12</p>
+                    <p class="mb-0">hours</p>
+                  </td>
+                  <td>
+                    <div class="d-flex align-items-center">
+                      <div>
+                        <img class="table_icon" src="assets/group.png" alt="">
+                      </div>
+                      <div class="ps-3">
+                        <p class="fw-medium mb-0">Annabelle Doney</p>
+                        <p class="text-secondary mb-0">Active</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td>[#1183] Workaround for OS X selects printing bug<p class="text-secondary mb-0">Chrome fixed the
+                      bug several vesrions ago, thus rendering this...</p>
+                  </td>
+                  <td><img class="hamburger" src="assets/more.png" alt=""></td>
+
+                </tr>
+                <tr>
+                  <td>
+                    <p class="fw-bold mb-0">16</p>
+                    <p class="mb-0">hours</p>
+                  </td>
+                  <td>
+                    <div class="d-flex align-items-center">
+                      <div>
+                        <img class="table_icon" src="assets/group.png" alt="">
+                      </div>
+                      <div class="ps-3">
+                        <p class="fw-medium mb-0">Robert Hauber</p>
+                        <p class="text-secondary mb-0">Active</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td>[#1249] Vertically center carousel controls<p class="text-secondary mb-0">try any caursol control
+                      and reduce the sccreen width below...</p>
+                  </td>
+                  <td><img class="hamburger" src="assets/more.png" alt=""></td>
+
+                </tr>
+                <tr>
+                  <td>
+                    <p class="fw-bold mb-0">20</p>
+                    <p class="mb-0">hours</p>
+                  </td>
+                  <td>
+                    <div class="d-flex align-items-center">
+                      <div>
+                        <img class="table_icon" src="assets/group.png" alt="">
+                      </div>
+                      <div class="ps-3">
+                        <p class="fw-medium mb-0">Chris Macintyre</p>
+                        <p class="text-secondary mb-0">Active</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td>[#1254] Inaccurate small pagination height<p class="text-secondary mb-0">The height of pagination
+                      elements in not consistent with...</p>
+                  </td>
+                  <td><img class="hamburger" src="assets/more.png" alt=""></td>
+
+                </tr>
+                <tr class="thick-bottom">
+                  <td>
+                    <p class="fw-bold mb-0">40</p>
+                    <p class="mb-0">hours</p>
+                  </td>
+                  <td>
+                    <div class="d-flex align-items-center">
+                      <div>
+                        <img class="table_icon" src="assets/group.png" alt="">
+                      </div>
+                      <div class="ps-3">
+                        <p class="fw-medium mb-0">Robert Hauber</p>
+                        <p class="text-secondary mb-0">Active</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td>[#1184] Round grid column gutter operations<p class="text-secondary mb-0">Left round up, right
+                      round up. should keep everithing...</p>
+                  </td>
+                  <td><img class="hamburger" src="assets/more.png" alt=""></td>
+                </tr>
+                <tr class="p-5">
+                  <td class="text-secondary">Resolved tickets</td>
+                  <td></td>
+                  <td></td>
+                  <td class="fw-medium"><span class="bg-success text-white py-1 px-2 rounded-4 text-nowrap">42</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div>
+                      <img class="table_icon" src="assets/check-mark.png" alt="">
+                    </div>
+                  </td>
+                  <td>
+                    <div class="d-flex align-items-center">
+                      <div>
+                        <img class="table_icon" src="assets/group.png" alt="">
+                      </div>
+                      <div class="ps-3">
+                        <p class="fw-medium mb-0">Mitchell Sitkin</p>
+                        <p class="text-secondary mb-0">Resolved</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td>[#1254] Inaccurate small pagination height<p class="text-secondary mb-0">The height of pagination
+                      elements in not consistent with...</p>
+                  </td>
+                  <td><img class="hamburger" src="assets/more.png" alt=""></td>
+
+                </tr>
+                <tr>
+                  <td>
+                    <div>
+                      <img class="table_icon" src="assets/check-mark.png" alt="">
+                    </div>
+                  </td>
+                  <td>
+                    <div class="d-flex align-items-center">
+                      <div>
+                        <img class="table_icon" src="assets/group.png" alt="">
+                      </div>
+                      <div class="ps-3">
+                        <p class="fw-medium mb-0">Brett Castellano</p>
+                        <p class="text-secondary mb-0">Resolved</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td>[#1254] Inaccurate small pagination height<p class="text-secondary mb-0">The height of pagination
+                      elements in not consistent with...</p>
+                  </td>
+                  <td><img class="hamburger" src="assets/more.png" alt=""></td>
+
+                </tr>
+                <tr class="thick-bottom">
+                  <td>
+                    <div>
+                      <img class="table_icon" src="assets/check-mark.png" alt="">
+                    </div>
+                  </td>
+                  <td>
+                    <div class="d-flex align-items-center">
+                      <div>
+                        <img class="table_icon" src="assets/group.png" alt="">
+                      </div>
+                      <div class="ps-3">
+                        <p class="fw-medium mb-0">Roxanne Forbes</p>
+                        <p class="text-secondary mb-0">Resolved</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td>[#1184] Round grid column gutter operations<p class="text-secondary mb-0">Left round up, right
+                      round up. should keep everithing...</p>
+                  </td>
+                  <td><img class="hamburger" src="assets/more.png" alt=""></td>
+                </tr>
+                <tr class="p-5">
+                  <td class="text-secondary">Closed tickets</td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>
+                    <p class="fw-bold mb-0">40</p>
+                    <p class="mb-0">hours</p>
+                  </td>
+                  <td>
+                    <div class="d-flex align-items-center">
+                      <div>
+                        <img class="table_icon" src="assets/group.png" alt="">
+                      </div>
+                      <div class="ps-3">
+                        <p class="fw-medium mb-0">Alan Macedo</p>
+                        <p class="text-secondary mb-0">Closed</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td>[#1254] Inaccurate small pagination height<p class="text-secondary mb-0">The height of pagination
+                      elements in not consistent with...</p>
+                  </td>
+                  <td><img class="hamburger" src="assets/more.png" alt=""></td>
+
+                </tr>
+                <tr>
+                  <td>
+                    <p class="fw-bold mb-0">40</p>
+                    <p class="mb-0">hours</p>
+                  </td>
+                  <td>
+                    <div class="d-flex align-items-center">
+                      <div>
+                        <img class="table_icon" src="assets/group.png" alt="">
+                      </div>
+                      <div class="ps-3">
+                        <p class="fw-medium mb-0">Katleen Jensenn</p>
+                        <p class="text-secondary mb-0">Closed</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td>[#1254] Inaccurate small pagination height<p class="text-secondary mb-0">The height of pagination
+                      elements in not consistent with...</p>
+                  </td>
+                  <td><img class="hamburger" src="assets/more.png" alt=""></td>
+
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card rounded-0 p-sm-4 p-3">
+
+          <div class="card-body d-flex">
+            <h5 class="card-title">Letest posts</h5>
+          </div>
+          <div class="table-scroll-x p-3">
+            <table class="table table-borderless">
+              <tbody>
+                <tr>
+                  <td>
+                    <div class="d-flex">
+                      <div>
+                        <img class="table_icon" src="assets/youtube.png" alt="">
+                      </div>
+                      <div class="d-flex flex-column ps-3">
+                        <p class="text-primary text-nowrap mb-0">Up unpacked friendly</p>
+                        <div class="d-flex play-button pb-3">
+                          <img src="assets/play.png" alt="">
+                          <p class="text-secondary mb-0 ps-1">Video tutorials</p>
+                        </div>
+                        <p class="text-nowrap">The him father parish looked has sooner.<br>Attached frwequently
+                          terminatedson<br>hello...</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="d-flex">
+                      <div>
+                        <img class="table_icon" src="assets/youtube.png" alt="">
+                      </div>
+                      <div class="d-flex flex-column ps-3">
+                        <p class="text-primary text-nowrap mb-0">Up unpacked friendly</p>
+                        <div class="d-flex play-button pb-3">
+                          <img src="assets/play.png" alt="">
+                          <p class="text-secondary mb-0 ps-1">Video tutorials</p>
+                        </div>
+                        <p class="text-nowrap">The him father parish looked has sooner.<br>Attached frwequently
+                          terminatedson<br>hello...</p>
+                      </div>
+                    </div>
+                  </td>
+
+                </tr>
+                <tr>
+                  <td>
+                    <div class="d-flex">
+                      <div>
+                        <img class="table_icon" src="assets/youtube.png" alt="">
+                      </div>
+                      <div class="d-flex flex-column ps-3">
+                        <p class="text-primary text-nowrap mb-0">Up unpacked friendly</p>
+                        <div class="d-flex play-button pb-3">
+                          <img src="assets/play.png" alt="">
+                          <p class="text-secondary mb-0 ps-1">Video tutorials</p>
+                        </div>
+                        <p class="text-nowrap">The him father parish looked has sooner.<br>Attached frwequently
+                          terminatedson<br>hello...</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="d-flex">
+                      <div>
+                        <img class="table_icon" src="assets/youtube.png" alt="">
+                      </div>
+                      <div class="d-flex flex-column ps-3">
+                        <p class="text-primary text-nowrap mb-0">Up unpacked friendly</p>
+                        <div class="d-flex play-button pb-3">
+                          <img src="assets/play.png" alt="">
+                          <p class="text-secondary mb-0 ps-1">Video tutorials</p>
+                        </div>
+                        <p class="text-nowrap">The him father parish looked has sooner.<br>Attached frwequently
+                          terminatedson<br>hello...</p>
+                      </div>
+                    </div>
+                  </td>
+
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Right-Main-Box -->
+      <div class="right-box d-flex flex-column gap-4">
+        <div class="card rounded-0 p-sm-4">
+
+          <div class="card-body d-flex">
+            <h5 class="card-title">Sales Statistics</h5>
+            <div class="nav_2_component">
+              <!-- <input type="date" value="2026-01-10" min="2026-01-01" max="2026-12-31"> -->
+              <input type="date" value="2026-01-15" min="2026-01-01" max="2026-12-31">
+            </div>
+          </div>
+          <div class="row ">
+
+            <div class="col-lg-4 col-md-6 col-sm-4 d-flex justify-content-center">
+              <div class="ps-2 d-flex flex-column align-items-center">
+                <p class="mb-0 fw-bold">5,689</p>
+                <p class="text-secondary mb-0">new orders</p>
+              </div>
+            </div>
+
+
+            <div class="col-lg-4 col-md-6 col-sm-4 d-flex justify-content-center">
+              <div class="ps-2 d-flex flex-column align-items-center">
+                <p class="mb-0 fw-bold">32,568</p>
+                <p class="text-secondary mb-0">this month</p>
+              </div>
+            </div>
+
+
+            <div class="col-lg-4 col-md-6 col-sm-4 d-flex justify-content-center">
+              <div class="ps-2 d-flex flex-column align-items-center">
+                <p class="mb-0 fw-bold">$23,464</p>
+                <p class="text-secondary mb-0">expected profit</p>
+              </div>
+            </div>
+
+          </div>
+          <img src="assets/line-graph.png" class="card-img-top" alt="...">
+          <img src="assets/elearning-chart.webp" class="card-img-top" alt="...">
+        </div>
+
+        <div class="container-fluid">
+          <div class="row d-flex gap-4 text-white">
+            <div class="col p-0">
+              <div class="card rounded-0 border-0 text-center col_3 d-flex flex-column align-items-center p-3">
+                <img src="assets/support.png" alt="">
+                <p class="fs-4 pt-3">68%</p>
+                <p>House Available</p>
+                <p class="text-secondary">64% average</p>
+                <img src="assets/bar-graph.jpg" class="card-img rounded-0 mb-4" alt="...">
+              </div>
+            </div>
+            <div class="col p-0">
+              <div class="card rounded-0 border-0 text-center col_3 d-flex flex-column align-items-center p-3">
+                <img src="assets/trophy.png" alt="">
+                <p class="fs-4 pt-3">82%</p>
+                <p>Productivity Goal</p>
+                <p class="text-secondary">87% average</p>
+                <img src="assets/bar-graph_2.png" class="card-img rounded-0 mb-4" alt="...">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card rounded-0 p-sm-4 p-3">
+
+          <div class="card-body d-flex">
+            <h5 class="card-title">Daily Sales Stats</h5>
+            <div class="d-flex nav_2_component">
+              <p class="text-danger fw-bold">$4,378</p>
+              <div class="setting_icon px-2">
+                <img src="assets/setting.png" alt="">
+              </div>
+              <p class=" r fw-bold">く</p>
+            </div>
+          </div>
+          <div class="d-flex">
+            <p>Alpha app</p>
+            <p class="nav_2_component">745 sales today</p>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Basic example" aria-valuenow="0" aria-valuemin="0"
+            aria-valuemax="100">
+            <div class="progress-bar" style="width: 74.5%">74.5%</div>
+          </div>
+          <div class="d-flex mt-2">
+            <p>Omega app</p>
+            <p class="nav_2_component">422 sales today</p>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Basic example" aria-valuenow="0" aria-valuemin="0"
+            aria-valuemax="100">
+            <div class="progress-bar" style="width: 42.2%">42.2%</div>
+          </div>
+          <div class="d-flex mt-2">
+            <p>Delta app</p>
+            <p class="nav_2_component">403 sales today</p>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Basic example" aria-valuenow="0" aria-valuemin="0"
+            aria-valuemax="100">
+            <div class="progress-bar" style="width: 40.3%">40.3%</div>
+          </div>
+          <div class="d-flex mt-2">
+            <p>Sigma app</p>
+            <p class="nav_2_component">445 sales today</p>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Basic example" aria-valuenow="0" aria-valuemin="0"
+            aria-valuemax="100">
+            <div class="progress-bar" style="width: 44.5%">44.5%</div>
+          </div>
+
+          <hr class="mb-0">
+          <div class="p-3 custom-table_2">
+            <table class="table ">
+              <thead>
+                <tr>
+                  <th scope="col">Application</th>
+                  <th scope="col"></th>
+                  <th scope="col">Time</th>
+                  <th scope="col">Price</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="text-secondary">
+                    <snp class="text-white bg-primary rounded-4 p-2">S</snp>
+                  </td>
+                  <td>
+                    <p class="mb-0">Sigma Applications</p>
+                    <p class="text-secondary">New Orders</p>
+                  </td>
+                  <td class="text-secondary">06:28 pm</td>
+                  <td class="fw-medium">$49.90
+                  </td>
+                </tr>
+                <tr>
+                  <td class="text-secondary">
+                    <snp class="text-white bg-danger rounded-4 p-2">A</snp>
+                  </td>
+                  <td>
+                    <p class="mb-0">Alpha Applications</p>
+                    <p class="text-secondary">Renewal</p>
+                  </td>
+                  <td class="text-secondary">04:252 pm</td>
+                  <td class="fw-medium">$90.50
+                  </td>
+                </tr>
+                <tr>
+                  <td class="text-secondary">
+                    <snp class="text-white bg-secondary rounded-4 p-2">D</snp>
+                  </td>
+                  <td>
+                    <p class="mb-0">Delta Applications</p>
+                    <p class="text-secondary">Support</p>
+                  </td>
+                  <td class="text-secondary">06:28 pm</td>
+                  <td class="fw-medium">$60.00
+                  </td>
+                </tr>
+                <tr>
+                  <td class="text-secondary">
+                    <snp class="text-white bg-success rounded-4 p-2">O</snp>
+                  </td>
+                  <td>
+                    <p class="mb-0">Omega Applications</p>
+                    <p class="text-secondary">Support</p>
+                  </td>
+                  <td class="text-secondary">11:46 am</td>
+                  <td class="fw-medium">$55.00
+                  </td>
+                </tr>
+                <tr>
+                  <td class="text-secondary">
+                    <snp class="text-white bg-danger rounded-4 p-2">A</snp>
+                  </td>
+                  <td>
+                    <p class="mb-0">Alpha Applications</p>
+                    <p class="text-secondary">Renewal</p>
+                  </td>
+                  <td class="text-secondary">10:29 am</td>
+                  <td class="fw-medium">$90.50
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card rounded-0 p-sm-4 p-3">
+
+          <div class="card-body d-flex">
+            <h5 class="card-title">My messages</h5>
+            <div class="nav_2_component">
+              <span>July 7, 10:30</span>
+              <span class="bg-success text-white rounded-4 py-1 px-2 ms-3">Online</span>
+            </div>
+          </div>
+          <div class="row pt-4 pb-2 g-4 d-flex ">
+
+            <div class="col-lg-4 col-md-6 col-sm-4 d-flex justify-content-center">
+              <div class="box d-flex flex-column align-items-center">
+                <p class="mb-0 fw-bold fs-5">2,345</p>
+                <p class="text-secondary">this week</p>
+              </div>
+            </div>
+
+
+            <div class="col-lg-4 col-md-6 col-sm-4 d-flex justify-content-center">
+              <div class="box d-flex flex-column align-items-center">
+                <p class="mb-0 fw-bold fs-5">3,568</p>
+                <p class="text-secondary">this month</p>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-4 d-flex justify-content-center align-items-center">
+              <div class="box d-flex flex-column align-items-center">
+                <p class="mb-0 fw-bold fs-5">32,693</p>
+                <p class="text-secondary">all messages</p>
+              </div>
+            </div>
+          </div>
+          <img class="custom-image" src="assets/blue_wave.jpg" alt="">
+          <hr class="mt-5">
+          <div class="d-flex justify-content-between px-5">
+            <p class="mb-0">Tuesday</p>
+            <p class="mb-0">Monday</p>
+            <p class="mb-0">Friday</p>
+          </div>
+          <hr>
+          <div class="d-flex align-items-center pb-4">
+            <div>
+              <img class="table_icon" src="assets/group.png" alt="">
+            </div>
+            <div class="ps-3">
+              <p class="text-primary mb-0">James Alexander</p>
+              <p class="mb-0">The contitutionally inventoried precariously...</p>
+            </div>
+          </div>
+          <div class="d-flex align-items-center pb-4">
+            <div>
+              <img class="table_icon" src="assets/group.png" alt="">
+            </div>
+            <div class="ps-3">
+              <p class="text-primary mb-0">Margo Baker</p>
+              <p class="mb-0">Pinched a well more moralchose goodness...</p>
+            </div>
+          </div>
+          <div class="d-flex align-items-center pb-4">
+            <div>
+              <img class="table_icon" src="assets/group.png" alt="">
+            </div>
+            <div class="ps-3">
+              <p class="text-primary mb-0">Jeremy Victorino</p>
+              <p class="mb-0">The contitutionally inventoried precariously...</p>
+            </div>
+          </div>
+          <div class="d-flex align-items-center pb-4">
+            <div>
+              <img class="table_icon" src="assets/group.png" alt="">
+            </div>
+            <div class="ps-3">
+              <p class="text-primary mb-0">Beatrix Diaz</p>
+              <p class="mb-0">The contitutionally inventoried precariously...</p>
+            </div>
+          </div>
+          <div class="d-flex align-items-center pb-4">
+            <div>
+              <img class="table_icon" src="assets/group.png" alt="">
+            </div>
+            <div class="ps-3">
+              <p class="text-primary mb-0">Richard Vamgo</p>
+              <p class="mb-0">The contitutionally inventoried precariously...</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card rounded-0 p-sm-4 p-3">
+
+          <div class="card-body d-flex">
+            <h5 class="card-title">Daily Financials</h5>
+            <div class="d-flex nav_2_component">
+              <p class="mb-0">Realtime</p>
+              <div class="form-check form-switch ms-3">
+                <input class="form-check-input switch-large" type="checkbox" switch>
+              </div>
+              <span class="bg-danger text-white rounded-4 py-1 px-2 ms-3">+86</span>
+            </div>
+          </div>
+          <div class="d-flex mt-3">
+            <p>Revenue</p>
+            <p class="nav_2_component text-secondary">USD, in thousands</p>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Basic example" aria-valuenow="0" aria-valuemin="0"
+            aria-valuemax="100">
+            <div class="progress-bar" style="width: 30%"></div>
+          </div>
+          <div class="d-flex mt-4">
+            <p>Profit</p>
+            <p class="nav_2_component text-secondary">in percents</p>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Basic example" aria-valuenow="0" aria-valuemin="0"
+            aria-valuemax="100">
+            <div class="progress-bar bg-danger" style="width: 30%"></div>
+          </div>
+          <div class="d-flex mt-4">
+            <p>Order Size</p>
+            <p class="nav_2_component text-secondary">Average value</p>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Basic example" aria-valuenow="0" aria-valuemin="0"
+            aria-valuemax="100">
+            <div class="progress-bar bg-success" style="width: 30%"></div>
+          </div>
+
+
+
+
+          <div class="d-flex mt-5 pt-5 align-items-center">
+            <img class="last_icon" src="assets/refresh.png" alt="">
+            <div class="ps-2">
+              <p class="mb-0">Stats for July, 6: <span class="fw-bold">1938</span>orders, <span
+                  class="text-danger fw-bold">$4220</span> revenue</p>
+              <p class="text-secondary mb-0">2 hours ago</p>
+            </div>
+            <img class="last_icon nav_2_component" src="assets/more (1).png" alt="">
+          </div>
+          <div class="d-flex mt-5 align-items-center">
+            <img class="last_icon" src="assets/refresh.png" alt="">
+            <div class="ps-2">
+              <p class="mb-0">Invoices<a href="#">#4732</a>and<a href="#">#4734</a> have been paid</p>
+              <p class="text-secondary mb-0">Dec 18, 18:36</p>
+            </div>
+            <img class="last_icon nav_2_component" src="assets/more (1).png" alt="">
+          </div>
+          <div class="d-flex mt-5 align-items-center">
+            <img class="last_icon" src="assets/refresh.png" alt="">
+            <div class="ps-2">
+              <p class="mb-0">Affiliate commission for june has been paid</p>
+              <p class="text-secondary mb-0">36 minutes ago</p>
+            </div>
+            <img class="last_icon nav_2_component" src="assets/more (1).png" alt="">
+          </div>
+          <div class="d-flex mt-5 align-items-center">
+            <img class="last_icon" src="assets/refresh.png" alt="">
+            <div class="ps-2">
+              <p class="mb-0">Order<a href="#">#37745</a>from July, 1st has been refunded</p>
+              <p class="text-secondary mb-0">4 minutes ago</p>
+            </div>
+            <img class="last_icon nav_2_component" src="assets/more (1).png" alt="">
+          </div>
+          <div class="d-flex mt-5 align-items-center">
+            <img class="last_icon" src="assets/refresh.png" alt="">
+            <div class="ps-2">
+              <p class="mb-0">Invoice<a href="#">#4769</a>has been sent to<a href="#">Robert Smith</a></p>
+              <p class="text-secondary mb-0">Dec 12, 05:46</p>
+            </div>
+            <img class="last_icon nav_2_component" src="assets/more (1).png" alt="">
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Header -->
+    <footer>
+      <div class="container-fluid">
+      <div class="d-flex align-items-center p-2">
+        <div class="text-secondary"><p class="mb-0">&copy; 2015 - 2018. <a href="#">Limitless Web App Kit</a> by <a href="#">Eugene Kopyov</a></p></div>
+        <div class="d-flex nav_2_component header_icon gap-3">
+          <div class="d-flex align-items-center effect">
+            <img src="assets/basketball.png" alt="">
+            <p class="ps-1 mb-0">Support</p>
+          </div>
+          <div class="d-flex align-items-center effect">
+            <img src="assets/google-docs.png" alt="">
+            <p class="ps-1 mb-0">Docs</p>
+          </div>
+          <div class="d-flex align-items-center effect">
+            <img src="assets/cart.png" alt="">
+            <p class="ps-1 mb-0 text-danger">Purchases</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    </footer>
+  </main>
+
+</body>
+
+</html>
