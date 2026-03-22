@@ -41,7 +41,7 @@ PS-2-Report/
 | Languages | C, C++, HTML, CSS, JavaScript, TypeScript, C# |
 | Frontend Frameworks | Bootstrap 5, React 18 |
 | Backend | ASP.NET Core 8 |
-| ORM / DB | Entity Framework Core, SQLite |
+| ORM / DB | Entity Framework Core, SQL |
 | State Management | React Hooks (useState, useEffect, useCallback) |
 | Routing | React Router v6 |
 | Build Tools | Vite, npm |
