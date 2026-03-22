@@ -1,0 +1,313 @@
+[
+  {
+    "id": 1,
+    "icon": "assets/tree.png",
+    "parent": "Trees",
+    "child": [
+      {
+        "id": 11,
+        "parent": "Jungle Trees",
+        "child": [
+          { "id": 111, "parent": "Kapok", "child": [] },
+          { "id": 112, "parent": "Rubber Tree", "child": [] },
+          { "id": 113, "parent": "Kapok", "child": [] },
+          { "id": 114, "parent": "Brazil Nut Tree", "child": [] },
+          { "id": 115, "parent": "Strangler Fig", "child": [] }
+        ]
+      },
+      {
+        "id": 12,
+        "parent": "Desert Trees",
+        "child": [
+          { "id": 121, "parent": "Acacia", "child": [] },
+          { "id": 122, "parent": "Date Palm", "child": [] },
+          { "id": 123, "parent": "Mesquite", "child": [] },
+          { "id": 124, "parent": "Baobab", "child": [] },
+          { "id": 125, "parent": "Ironwood", "child": [] }
+        ]
+      },
+      {
+        "id": 13,
+        "parent": "Fruit Trees",
+        "child": [
+          { "id": 131, "parent": "Mango", "child": [] },
+          { "id": 132, "parent": "Apple", "child": [] },
+          { "id": 133, "parent": "Banana", "child": [] },
+          { "id": 134, "parent": "Orange", "child": [] },
+          { "id": 135, "parent": "Guava", "child": [] }
+        ]
+      },
+      {
+        "id": 14,
+        "parent": "Mountain Trees",
+        "child": [
+          { "id": 141, "parent": "Pine", "child": [] },
+          { "id": 142, "parent": "Cedar", "child": [] },
+          { "id": 143, "parent": "Fir", "child": [] },
+          { "id": 144, "parent": "Spruce", "child": [] },
+          { "id": 145, "parent": "Hemlock", "child": [] }
+        ]
+      },
+      {
+        "id": 15,
+        "parent": "Medicinal Trees",
+        "child": [
+          { "id": 151, "parent": "Neem", "child": [] },
+          { "id": 152, "parent": "Eucalyptus", "child": [] },
+          { "id": 153, "parent": "Sandalwood", "child": [] },
+          { "id": 154, "parent": "Arjun", "child": [] },
+          { "id": 155, "parent": "Ashoka", "child": [] }
+        ]
+      }
+    ]
+  },
+
+  {
+    "id": 2,
+    "icon": "assets/car.png",
+    "parent": "Cars",
+    "child": [
+      {
+        "id": 21,
+        "parent": "SUV",
+        "child": [
+          { "id": 211, "parent": "Fortuner", "child": [] },
+          { "id": 212, "parent": "Endeavour", "child": [] },
+          { "id": 213, "parent": "Creta", "child": [] },
+          { "id": 214, "parent": "Scorpio", "child": [] },
+          { "id": 215, "parent": "Seltos", "child": [] }
+        ]
+      },
+      {
+        "id": 22,
+        "parent": "Sedan",
+        "child": [
+          { "id": 221, "parent": "City", "child": [] },
+          { "id": 222, "parent": "Verna", "child": [] },
+          { "id": 223, "parent": "Ciaz", "child": [] },
+          { "id": 224, "parent": "Slavia", "child": [] },
+          { "id": 225, "parent": "Virtus", "child": [] }
+        ]
+      },
+      {
+        "id": 23,
+        "parent": "Hatchback",
+        "child": [
+          { "id": 231, "parent": "Swift", "child": [] },
+          { "id": 232, "parent": "i20", "child": [] },
+          { "id": 233, "parent": "Polo", "child": [] },
+          { "id": 234, "parent": "Baleno", "child": [] },
+          { "id": 235, "parent": "Tiago", "child": [] }
+        ]
+      },
+      {
+        "id": 24,
+        "parent": "Luxury",
+        "child": [
+          { "id": 241, "parent": "BMW 5 Series", "child": [] },
+          { "id": 242, "parent": "Audi A6", "child": [] },
+          { "id": 243, "parent": "Mercedes E-Class", "child": [] },
+          { "id": 244, "parent": "Volvo S90", "child": [] },
+          { "id": 245, "parent": "Jaguar XF", "child": [] }
+        ]
+      },
+      {
+        "id": 25,
+        "parent": "Electric",
+        "child": [
+          { "id": 251, "parent": "Tesla Model 3", "child": [] },
+          { "id": 252, "parent": "Nexon EV", "child": [] },
+          { "id": 253, "parent": "MG ZS EV", "child": [] },
+          { "id": 254, "parent": "BYD Atto 3", "child": [] },
+          { "id": 255, "parent": "Hyundai Kona", "child": [] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "icon": "assets/motor.png",
+    "parent": "Bikes",
+    "child": [
+      {
+        "id": 31,
+        "parent": "Sports",
+        "child": [
+          { "id": 311, "parent": "R1", "child": [] },
+          { "id": 312, "parent": "Ninja ZX10R", "child": [] },
+          { "id": 313, "parent": "Panigale V4", "child": [] },
+          { "id": 314, "parent": "Hayabusa", "child": [] },
+          { "id": 315, "parent": "S1000RR", "child": [] }
+        ]
+      },
+      {
+        "id": 32,
+        "parent": "Cruiser",
+        "child": [
+          { "id": 321, "parent": "Bullet 350", "child": [] },
+          { "id": 322, "parent": "Meteor 350", "child": [] },
+          { "id": 323, "parent": "Harley Iron 883", "child": [] },
+          { "id": 324, "parent": "Avenger 220", "child": [] },
+          { "id": 325, "parent": "Vulcan S", "child": [] }
+        ]
+      },
+      {
+        "id": 33,
+        "parent": "Adventure",
+        "child": [
+          { "id": 331, "parent": "Himalayan", "child": [] },
+          { "id": 332, "parent": "KTM 390 ADV", "child": [] },
+          { "id": 333, "parent": "GS 1250", "child": [] },
+          { "id": 334, "parent": "Africa Twin", "child": [] },
+          { "id": 335, "parent": "Tiger 900", "child": [] }
+        ]
+      },
+      {
+        "id": 34,
+        "parent": "Electric",
+        "child": [
+          { "id": 341, "parent": "Ola S1", "child": [] },
+          { "id": 342, "parent": "Ather 450X", "child": [] },
+          { "id": 343, "parent": "Revolt RV400", "child": [] },
+          { "id": 344, "parent": "Tork Kratos", "child": [] },
+          { "id": 345, "parent": "Ultraviolette F77", "child": [] }
+        ]
+      },
+      {
+        "id": 35,
+        "parent": "Commuter",
+        "child": [
+          { "id": 351, "parent": "Splendor", "child": [] },
+          { "id": 352, "parent": "Shine", "child": [] },
+          { "id": 353, "parent": "Passion", "child": [] },
+          { "id": 354, "parent": "Glamour", "child": [] },
+          { "id": 355, "parent": "CT 110", "child": [] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "icon": "assets/device.png",
+    "parent": "Electronics",
+    "child": [
+      {
+        "id": 41,
+        "parent": "Smartphones",
+        "child": [
+          { "id": 411, "parent": "iPhone 15", "child": [] },
+          { "id": 412, "parent": "Galaxy S23", "child": [] },
+          { "id": 413, "parent": "Pixel 8", "child": [] },
+          { "id": 414, "parent": "OnePlus 12", "child": [] },
+          { "id": 415, "parent": "Xiaomi 14", "child": [] }
+        ]
+      },
+      {
+        "id": 42,
+        "parent": "Laptops",
+        "child": [
+          { "id": 421, "parent": "MacBook Pro", "child": [] },
+          { "id": 422, "parent": "Dell XPS", "child": [] },
+          { "id": 423, "parent": "HP Spectre", "child": [] },
+          { "id": 424, "parent": "Lenovo ThinkPad", "child": [] },
+          { "id": 425, "parent": "Asus ROG", "child": [] }
+        ]
+      },
+      {
+        "id": 43,
+        "parent": "Television",
+        "child": [
+          { "id": 431, "parent": "Sony Bravia", "child": [] },
+          { "id": 432, "parent": "LG OLED", "child": [] },
+          { "id": 433, "parent": "Samsung QLED", "child": [] },
+          { "id": 434, "parent": "Mi TV", "child": [] },
+          { "id": 435, "parent": "TCL 4K", "child": [] }
+        ]
+      },
+      {
+        "id": 44,
+        "parent": "Headphones",
+        "child": [
+          { "id": 441, "parent": "AirPods Pro", "child": [] },
+          { "id": 442, "parent": "Sony WH-1000XM5", "child": [] },
+          { "id": 443, "parent": "Boat Rockerz", "child": [] },
+          { "id": 444, "parent": "JBL Tune", "child": [] },
+          { "id": 445, "parent": "Sennheiser HD", "child": [] }
+        ]
+      },
+      {
+        "id": 45,
+        "parent": "Gaming",
+        "child": [
+          { "id": 451, "parent": "PlayStation 5", "child": [] },
+          { "id": 452, "parent": "Xbox Series X", "child": [] },
+          { "id": 453, "parent": "Nintendo Switch", "child": [] },
+          { "id": 454, "parent": "Steam Deck", "child": [] },
+          { "id": 455, "parent": "ROG Ally", "child": [] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "icon": "assets/global.png",
+    "parent": "Continents",
+    "child": [
+      {
+        "id": 51,
+        "parent": "Asia",
+        "child": [
+          { "id": 511, "parent": "India", "child": [] },
+          { "id": 512, "parent": "China", "child": [] },
+          { "id": 513, "parent": "Japan", "child": [] },
+          { "id": 514, "parent": "Thailand", "child": [] },
+          { "id": 515, "parent": "Indonesia", "child": [] }
+        ]
+      },
+      {
+        "id": 52,
+        "parent": "Europe",
+        "child": [
+          { "id": 521, "parent": "Germany", "child": [] },
+          { "id": 522, "parent": "France", "child": [] },
+          { "id": 523, "parent": "Italy", "child": [] },
+          { "id": 524, "parent": "Spain", "child": [] },
+          { "id": 525, "parent": "Netherlands", "child": [] }
+        ]
+      },
+      {
+        "id": 53,
+        "parent": "North America",
+        "child": [
+          { "id": 531, "parent": "USA", "child": [] },
+          { "id": 532, "parent": "Canada", "child": [] },
+          { "id": 533, "parent": "Mexico", "child": [] },
+          { "id": 534, "parent": "Cuba", "child": [] },
+          { "id": 535, "parent": "Panama", "child": [] }
+        ]
+      },
+      {
+        "id": 54,
+        "parent": "South America",
+        "child": [
+          { "id": 541, "parent": "Brazil", "child": [] },
+          { "id": 542, "parent": "Argentina", "child": [] },
+          { "id": 543, "parent": "Chile", "child": [] },
+          { "id": 544, "parent": "Peru", "child": [] },
+          { "id": 545, "parent": "Colombia", "child": [] }
+        ]
+      },
+      {
+        "id": 55,
+        "parent": "Africa",
+        "child": [
+          { "id": 551, "parent": "Nigeria", "child": [] },
+          { "id": 552, "parent": "Kenya", "child": [] },
+          { "id": 553, "parent": "Egypt", "child": [] },
+          { "id": 554, "parent": "South Africa", "child": [] },
+          { "id": 555, "parent": "Morocco", "child": [] }
+        ]
+      }
+    ]
+  }
+]
